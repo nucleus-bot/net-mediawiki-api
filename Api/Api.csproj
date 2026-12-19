@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <RootNamespace>Nucleus.Wiki.Api</RootNamespace>
+        
+        <AssemblyName>Nucleus.Wiki.Api</AssemblyName>
+        <OutputType>Library</OutputType>
+        
+        <!-- NuGet -->
+        <PackageId>Nucleus.Wiki.Api</PackageId>
+        <Version>0.0.1-prerelease</Version>
+        
+        <PublishRelease>true</PublishRelease>
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        
+        <!-- Package Information -->
+        <ProductName>Nucleus.Wiki.Api</ProductName>
+        <Authors>Greg Stefanowich</Authors>
+        <Description>A library for interacting with the MediaWiki API</Description>
+        
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageProjectUrl>https://github.com/nucleus-bot/net-mediawiki-api</PackageProjectUrl>
+        <PackageTags>mediawiki</PackageTags>
+        <NeutralLanguage>en</NeutralLanguage>
+        <LangVersion>14</LangVersion>
+    </PropertyGroup>
+    
+    <ItemGroup>
+      <PackageReference Include="TheElm.Collections" Version="1.0.0" />
+      <PackageReference Include="TheElm.Text.Json" Version="1.4.0" />
+      <PackageReference Include="TheElm.Url" Version="1.2.0" />
+    </ItemGroup>
+    
+    <ItemGroup>
+        <None Include="README.md" Pack="true" PackagePath=""/>
+    </ItemGroup>
+</Project>
